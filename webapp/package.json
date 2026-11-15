@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "sync-data": "node scripts/sync-data.mjs",
-    "dev": "npm run sync-data && vite",
-    "build": "npm run sync-data && vite build",
+    "dev": "node init && npm run sync-data && vite",
+    "build": "node init && npm run sync-data && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -15,6 +15,8 @@ from langchain_openai import ChatOpenAI
 from langgraph.graph import END, StateGraph
 from pydantic import BaseModel
 
+import utils.transport
+import utils.session
 DATA = Path(__file__).resolve().parent.parent / "data"
 PLACES = {p["id"]: p for p in json.loads((DATA / "places.json").read_text())["places"]}
 EXPERIMENTS = {e["name"]: e for e in json.loads((DATA / "experiments.json").read_text())["experiments"] if e["name"]}
